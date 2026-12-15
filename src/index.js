@@ -39,7 +39,6 @@ const layout = (body) => `
   </html>
 `
 // main page route: you will edit this line often
-app.get('/', (c) => c.html(layout('')))
 // READ: one page with the form and every row
 app.get('/', async (c) => {
   // (5) the sales query goes here
